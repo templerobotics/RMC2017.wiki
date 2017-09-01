@@ -1,7 +1,7 @@
 # OS:
-Ubuntu/Xubuntu/Lubuntu 14.04 (Trusty Tahr)
+Ubuntu/Xubuntu/Lubuntu 16.04
 
-For a virtual machine, you may want to run Xubuntu or Lubuntu, make sure you are downloading the 14.04 versions of those distros
+For a virtual machine, you may want to run Xubuntu or Lubuntu, make sure you are downloading the 16.04 versions of those distros
 
 # Software Installation
 ## Python Packages
@@ -16,11 +16,13 @@ Open Terminal, and type out these following commands:
 Run this in terminal:
     sudo apt-get install libopencv-dev python-opencv
 
-## ROS Indigo
+and if necessary, build OpenCV3: http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/linux_install/linux_install.html
+
+## ROS Kinetic
 Follow this [ROS Installation Guide](http://wiki.ros.org/indigo/Installation/Ubuntu)
 Remember to perform the **desktop-full installation**
 
-When you are finished intalling, you will need to configure your workspace. Follow: [Workspace Setup](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+When you are finished installing, you will need to configure your work space. Follow: [Workspace Setup](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
 Remember to source your setup.bash files (You will need to source these files anytime you open a new terminal window and you would want to perform rosrun/roslaunch commands to start up your ROS code:
 
@@ -39,9 +41,11 @@ Now when you create a package that you will use with your OpenCV code you will n
       rospy
       opencv2_catkin
     )
-On my Github you can look at the OpenCVResources folder, and check out CMakeLists.txt and just follow along that as a guideline.
 
 # ROS Tutorials
+Start here: [ROS Computational Graph Levels](http://wiki.ros.org/ROS/Concepts)
+
+
 Go here [LINK](http://wiki.ros.org/ROS/Tutorials) or follow through the list:
 
 1. Configuring your ROS environment: [ROS Tutorial 1](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
@@ -59,6 +63,8 @@ Go here [LINK](http://wiki.ros.org/ROS/Tutorials) or follow through the list:
 7. Writing a Publisher/Subscriber in Python: [ROS Tutorial 7](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29)
 
 8. Examining Publisher/Subscriber in Python: [ROS Tutorial 8](http://wiki.ros.org/ROS/Tutorials/ExaminingPublisherSubscriber)
+
+
 
 
 
