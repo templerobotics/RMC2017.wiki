@@ -18,6 +18,14 @@ Run this in terminal:
 
 and if necessary, build OpenCV3: http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/linux_install/linux_install.html
 
+You wanted tutorials?
+PyImageSearch is a goto here:
+1. [Distance to a beacon](http://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/)
+2. [Identify Shapes](http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/)
+3. [Identify Cats with some machine learning](http://www.pyimagesearch.com/2016/06/20/detecting-cats-in-images-with-opencv/)
+4. [Detect People](http://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/)
+5. [Calibrate a Camera](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html)
+
 ## ROS Kinetic
 Follow this [ROS Installation Guide](http://wiki.ros.org/indigo/Installation/Ubuntu)
 Remember to perform the **desktop-full installation**
