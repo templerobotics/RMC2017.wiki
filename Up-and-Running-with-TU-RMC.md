@@ -27,7 +27,7 @@ PyImageSearch is a goto here:
 5. [Calibrate a Camera](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html)
 
 ## ROS Kinetic
-Follow this [ROS Installation Guide](http://wiki.ros.org/indigo/Installation/Ubuntu)
+Follow this [ROS Installation Guide](http://wiki.ros.org/kinetic/Installation)
 Remember to perform the **desktop-full installation**
 
 When you are finished installing, you will need to configure your work space. Follow: [Workspace Setup](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
