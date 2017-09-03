@@ -3,6 +3,10 @@ Ubuntu/Xubuntu/Lubuntu 16.04
 
 For a virtual machine, you may want to run Xubuntu or Lubuntu, make sure you are downloading the 16.04 versions of those distros
 
+## Getting a Virtual Machine Up:
+
+[Lifehacker Guide](http://lifehacker.com/5204434/the-beginners-guide-to-creating-virtual-machines-with-virtualbox)
+
 # Software Installation
 ## Python Packages
 Important note: DO NOT INSTALL AN AGGREGATED PYTHON PACKAGE LIKE ANACONDA. ROS will have a LOT of trouble identifying system filepaths for these libraries, and it would take a lot of time trying to reroute your ROS environmental variables. Install these packages individually:
