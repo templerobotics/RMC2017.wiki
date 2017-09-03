@@ -36,3 +36,11 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 [Circuits Playlist](https://www.youtube.com/playlist?list=PLah6faXAgguOeMUIxS22ZU4w5nDvCl5gs)
 
+# Some Random Motivation:
+
+Check out some of these random videos/projects that influenced some of our work:
+
+[Laser Eye Robot](https://www.youtube.com/watch?v=Q8zC3-ZQFJI)
+
+[Biohacking a dog](https://www.youtube.com/watch?v=8KrNaFFhhw0)
+
