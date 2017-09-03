@@ -53,6 +53,8 @@ Now when you create a package that you will use with your OpenCV code you will n
 # ROS Tutorials
 Start here: [ROS Computational Graph Levels](http://wiki.ros.org/ROS/Concepts)
 
+Check out the video version: [ROS Video Playlist](https://www.youtube.com/playlist?list=PLH-vcjgGSri0sipCweLukjPvJuoUpGchJ)
+
 
 Go here [LINK](http://wiki.ros.org/ROS/Tutorials) or follow through the list:
 
