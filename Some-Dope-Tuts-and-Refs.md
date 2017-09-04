@@ -20,6 +20,8 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 [ROS Localization Package](http://docs.ros.org/lunar/api/robot_localization/html/index.html)
 
+[Occupancy Grids](https://en.wikipedia.org/wiki/Occupancy_grid_mapping)
+
 ## Controls and Motors
 
 [PID Control](https://www.youtube.com/watch?v=UR0hOmjaHp0)
