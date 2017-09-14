@@ -1,3 +1,18 @@
+
+# NEW!! ROS ON MATLAB!
+
+[LINK](https://www.mathworks.com/help/robotics/getting-started-with-robotics-system-toolbox.html)
+Yeah so go grab a copy of matlab from:
+[Temple Link](https://download.temple.edu/the_math_works/matlab.aspx?swid=1)
+
+Then in MATLAB, goto Manage Add-Ons, search up 'Robtoics Systems Toolbox' and hit up the tutorials!
+
+
+
+
+
+
+
 # OS:
 Ubuntu/Xubuntu/Lubuntu 16.04
 
