@@ -14,17 +14,17 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 ## Computer Science and Modeling Principles
 
-[Priority Queues] (http://pages.cs.wisc.edu/~vernon/cs367/notes/11.PRIORITY-Q.html)
+[Priority Queues](http://pages.cs.wisc.edu/~vernon/cs367/notes/11.PRIORITY-Q.html)
 
-[Notable Implementation of a Priority Queue] (http://pages.cs.wisc.edu/~vernon/cs367/notes/11.PRIORITY-Q.html)
+[Notable Implementation of a Priority Queue](http://pages.cs.wisc.edu/~vernon/cs367/notes/11.PRIORITY-Q.html)
 
-[Calculate Robot's Forward Kinematics] (http://blog.robotiq.com/how-to-calculate-a-robots-forward-kinematics-in-5-easy-steps)
+[Calculate Robot's Forward Kinematics](http://blog.robotiq.com/how-to-calculate-a-robots-forward-kinematics-in-5-easy-steps)
 
-[More About Robot Kinematics] (http://www.southampton.ac.uk/~rmc1/robotics/arkinematics.htm)
+[More About Robot Kinematics](http://www.southampton.ac.uk/~rmc1/robotics/arkinematics.htm)
 
-[Basic PathFinding] (http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
+[Basic PathFinding](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
 
-[Basic PathTracking] (https://www.mathworks.com/help/robotics/ug/pure-pursuit-controller.html)
+[Basic PathTracking](https://www.mathworks.com/help/robotics/ug/pure-pursuit-controller.html)
 
 
 
