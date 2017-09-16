@@ -10,6 +10,8 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage)
 
+[Servo Control with Raspberry Pi](http://www.instructables.com/id/Servo-Motor-Control-With-Raspberry-Pi/)
+
 ## Computer Science and Modeling Principles
 
 [Priority Queues] (http://pages.cs.wisc.edu/~vernon/cs367/notes/11.PRIORITY-Q.html)
