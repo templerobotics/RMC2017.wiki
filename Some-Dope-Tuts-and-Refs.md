@@ -59,6 +59,8 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 Check out some of these random videos/projects that influenced some of our work:
 
+[Project Ideas](https://www.hackster.io)
+
 [Laser Eye Robot](https://www.youtube.com/watch?v=Q8zC3-ZQFJI)
 
 [Biohacking a dog](https://www.youtube.com/watch?v=8KrNaFFhhw0)
