@@ -55,6 +55,8 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 [Circuits Playlist](https://www.youtube.com/playlist?list=PLah6faXAgguOeMUIxS22ZU4w5nDvCl5gs)
 
+[Buck Converters/Current Limiters](https://www.youtube.com/watch?v=8uoo5pAeWZI)
+
 # Some Random Motivation:
 
 Check out some of these random videos/projects that influenced some of our work:
