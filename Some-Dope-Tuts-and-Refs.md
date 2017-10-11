@@ -6,6 +6,8 @@ Here you'll find a series of tutorials, guides, and references for some importan
 
 Contains some useful basic guides on programming Arduinos, circuits, controls, etc:
 
+[Learn Arduino in 15 Minutes](https://www.youtube.com/watch?v=nL34zDTPkcs)
+
 [Dr. H's High School Robotics Camp Guides](https://sites.google.com/a/temple.edu/temple-robotics-camp/)
 
 [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage)
