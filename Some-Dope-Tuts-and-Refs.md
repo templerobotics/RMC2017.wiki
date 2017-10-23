@@ -28,6 +28,8 @@ Contains some useful basic guides on programming Arduinos, circuits, controls, e
 
 [Basic PathTracking](https://www.mathworks.com/help/robotics/ug/pure-pursuit-controller.html)
 
+[Arm Robot Kinematics and Joints](http://www.coppeliarobotics.com/helpFiles/en/jointDescription.htm)
+
 
 
 ## Localization and Sensors
