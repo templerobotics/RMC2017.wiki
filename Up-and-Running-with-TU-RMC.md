@@ -45,19 +45,7 @@ Remember to source your setup.bash files (You will need to source these files an
 
     source /opt/ros/indigo/setup.bash
     source devel/setup.bash
-# Getting OpenCV working with ROS
-**NOTE: YOU MAY WANT TO DO SOME ROS TUTORIALS BEFORE YOU JUMP INTO DOING THIS**
-You'll need to download TWO packages to add into your catkin_ws src package folder:
-https://github.com/ethz-asl/opencv2_catkin (Download as a ZIP, extract and place into catkin_ws/src
 
-https://github.com/catkin/catkin_simple (Download as a ZIP, extract and place into catkin_ws/src
-
-Now when you create a package that you will use with your OpenCV code you will need to edit the CMakeLists file to show/find packages for opencv2_catkin:
-
-    find_package(catkin REQUIRED COMPONENTS
-      rospy
-      opencv2_catkin
-    )
 
 # ROS Tutorials
 Start here: [ROS Computational Graph Levels](http://wiki.ros.org/ROS/Concepts)
