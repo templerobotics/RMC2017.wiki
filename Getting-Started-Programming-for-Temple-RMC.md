@@ -34,5 +34,10 @@ To launch a terminal window, simply press `Ctrl+Alt+T`. From this window you can
 
 <sub>Note: you should be careful with any command you run as root; [certain commands](https://www.tecmint.com/10-most-dangerous-commands-you-should-never-execute-on-linux/) run with `sudo` can access sensitive system files that could mess up your computer if you're not careful!</sub>
 
+## ROS
+
+To better structure our code and make it easier to develop modules as a team much of our software is written using the Robot Operating System, or [ROS](http://www.ros.org/). Despite its name, ROS is not a full-fledged operating system, but a software framework. Its main purpose is to allow communication through different programs, known as nodes. It also contains a repository of packages and nodes used specifically for robotics research and development. For our code, we are currently using ROS Kinetic. To install ROS Kinetic on Ubuntu, simply open a terminal window and run `sudo apt install ros-kinetic-desktop-full`.
+
+Once your install is completed, you can start working with ROS. Check out the full list of official tutorials here: [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials)
 
 
