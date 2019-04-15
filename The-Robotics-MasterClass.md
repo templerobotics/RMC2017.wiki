@@ -34,6 +34,9 @@ You can follow this [tutorial](https://github.com/templerobotics/main/wiki/Netwo
 
 ROS is generally used for our upper-level decision making and control systems. When you get down to real-time hardware however, ROS will not keep up. This is where control system design comes in. Whether you're an EE, CS, or ME control system design and the modeling principles that follow it will show up a lot throughout your engineering career. Here are some tutorials to help you get a handle:
 
+This is a great pdf that goes over the entire span of modeling, simulation, and control (From classical to modern) systems. It's written for high schoolers:
+[Control System Master Guide](https://file.tavsys.net/control/state-space-guide.pdf)
+
 Brian Douglas posts some great Khan Academy-like tutorials on classical control theory and design techniques
 [Brian Douglas Control Tutorials](https://www.youtube.com/channel/UCq0imsn84ShAe9PBOFnoIrg)
 
