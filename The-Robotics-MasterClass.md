@@ -65,7 +65,7 @@ And MATLAB tech talks (By Brian Douglas again):
 
 # Electronics
 
-[Simulating Arduino Circuits at Home](https://github.com/templerobotics/main/wiki/TinkerCAD-Virtual-Circuits-Arduino-Simulator)
+[Simulating Arduino Circuits at Home](https://github.com/templerobotics/main/wiki/TinkerCAD-Virtual-Circuits-(Arduino-Simulator))
 
 [Brushed vs Brushless DC Motors](https://www.youtube.com/watch?v=Sbxd8vY_j3o)
 
