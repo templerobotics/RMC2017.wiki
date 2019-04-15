@@ -146,3 +146,6 @@ Go here [LINK](http://wiki.ros.org/ROS/Tutorials) or follow through the list:
 
 8. Examining Publisher/Subscriber in Python: [ROS Tutorial 8](http://wiki.ros.org/ROS/Tutorials/ExaminingPublisherSubscriber)
 
+And MooresRobots is a good place to sort of combine everything you know about robotics (Control systems, ROS, hardware):
+[MooresRobots](http://moorerobots.com/blog)
+
