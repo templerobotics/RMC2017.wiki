@@ -1,6 +1,8 @@
 # Welcome!
 Here are some resources to get you started in the world of robotics engineering. The resources posted here are aimed for software, electrical, controls, systems, and mechanical engineers. In an ideal situation, you should have some level of mastery over all of these topics as a robotic - but work through the topics that interest you and just remember to just jump in and start building as that is the best way to learn. 
 
+If you have any tutorials or resources you want added on here just @ and post on Slack and we can append them.
+
 ***
 
 To those working on software (CS, EE, CE, etc.) here's a hot tip: Learn general concepts posted here first; THEN learn ROS (Robot Operating System). Yes, the entire stack for RMC uses ROS, but just know that ROS is a large framework; and it does take a while to learn. The best way we get our engineers contributing to our projects is getting them on hands-on experience as fast as possible. So being able to have a mastery over programming, hardware, control systems, etc. really makes the process of learning ROS easier. 
@@ -21,6 +23,12 @@ Note that it's not necessary to get Linux going on your machine in order to cont
 We are working on ROS Kinetic Kame which requires Python 2.7 and C++ 11. Our version control follows the REP3 standards, you can read more about that [here](http://www.ros.org/reps/rep-0003.html#kinetic-kame-may-2016-may-2021)
 
 The version of ROS determines the disto we use for Linux as well as the version of our software development languages. 
+
+# General Programming:
+
+[Introduction to Computer Science](https://www.edx.org/course/cs50s-introduction-to-computer-science)
+
+[Solving problems using code](https://www.codingame.com)
 
 # Computer Vision
 
