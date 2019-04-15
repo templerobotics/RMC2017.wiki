@@ -33,11 +33,3 @@ Ubuntu has a graphical user interface, similar to other operating systems such a
 To launch a terminal window, simply press `Ctrl+Alt+T`. From this window you can type commands and run them using enter. There are thousands of commands available on any Linux distribution depending on the software you have installed; however, one useful command on Ubuntu is `apt install`. This allows you to install software packages from Ubuntu's official software repositories. When installing software, you may need root or administrator privileges. To run a command with root access, simply prefix it with `sudo`. For example, if you wanted to install [GCC](https://gcc.gnu.org/), the standard C/C++ compiler for Linux, you would run the command `sudo apt install gcc`.
 
 <sub>Note: you should be careful with any command you run as root; [certain commands](https://www.tecmint.com/10-most-dangerous-commands-you-should-never-execute-on-linux/) run with `sudo` can access sensitive system files that could mess up your computer if you're not careful!</sub>
-
-## ROS
-
-To better structure our code and make it easier to develop modules as a team much of our software is written using the Robot Operating System, or [ROS](http://www.ros.org/). Despite its name, ROS is not a full-fledged operating system, but a software framework. Its main purpose is to allow communication through different programs, known as nodes. It also contains a repository of packages and nodes used specifically for robotics research and development. For our code, we are currently using ROS Kinetic. To install ROS Kinetic on Ubuntu, simply open a terminal window and run `sudo apt install ros-kinetic-desktop-full`.
-
-Once your install is completed, you can start working with ROS. Check out the full list of official tutorials here: [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials)
-
-
