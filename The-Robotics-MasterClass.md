@@ -117,7 +117,7 @@ When you are finished installing, you will need to configure your work space. Fo
 
 Remember to source your setup.bash files (You will need to source these files anytime you open a new terminal window and you would want to perform rosrun/roslaunch commands to start up your ROS code:
 
-    source /opt/ros/indigo/setup.bash
+    source /opt/ros/kinetic/setup.bash
     source devel/setup.bash
 
 
